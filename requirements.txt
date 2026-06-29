@@ -1,0 +1,14 @@
+# Core (required)
+numpy>=1.24
+Pillow>=9.0
+
+# Trainable text recogniser (the CRNN model + training loop)
+torch>=2.0          # CPU build is fine: pip install torch --index-url https://download.pytorch.org/whl/cpu
+
+# Translation (pick at least one; deep-translator needs network, argos is offline)
+deep-translator>=1.11
+# argostranslate>=1.9   # optional, fully offline neural translation
+
+# Optional general-purpose OCR fallbacks for full-page / multi-line photos
+# pytesseract>=0.3.10   # also needs the system `tesseract` binary
+# easyocr>=1.7
