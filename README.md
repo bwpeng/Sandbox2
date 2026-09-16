@@ -121,3 +121,12 @@ python tests/test_pipeline.py        # or: python -m pytest tests/
 - `deep-translator` needs network access. With no network and no `argostranslate`
   installed, the translator falls back to a small built-in dictionary that covers
   the sample vocabulary so the demo still runs.
+
+---
+
+## Also in this repository
+
+**[`health-tracker/`](health-tracker)** — Pulse, a front-end-only React demo of
+a cross-platform health tracker interface (activity rings, charts, food and
+sleep logging). Independent of the translator above; see its own README to run
+it.
